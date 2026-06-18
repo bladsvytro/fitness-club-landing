@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ИМПУЛЬС — фитнес-клуб | Первая тренировка бесплатно</title>
+  <meta name="description" content="Фитнес-клуб «Импульс»: тренажёрный зал, групповые программы, бокс и кроссфит. Первая пробная тренировка — бесплатно. Расписание, тренеры, запись онлайн." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="canonical" href="https://bladsvytro.github.io/fitness-club-landing/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ИМПУЛЬС — первая тренировка бесплатно" />
+  <meta property="og:description" content="Тренажёрный зал, групповые, бокс, кроссфит. Пробная тренировка бесплатно." />
+  <meta property="og:image" content="https://bladsvytro.github.io/fitness-club-landing/assets/img/og-cover.png" />
+  <meta property="og:url" content="https://bladsvytro.github.io/fitness-club-landing/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0a0a'/%3E%3Cpath d='M7 16h4l3-8 4 16 3-8h4' stroke='%23ff5a1f' stroke-width='2.4' fill='none' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="manifest" href="site.webmanifest" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsActivityLocation",
+    "name": "Фитнес-клуб «Импульс»",
+    "image": "https://bladsvytro.github.io/fitness-club-landing/assets/img/og-cover.png",
+    "telephone": "+7-900-000-00-00",
+    "priceRange": "₽₽",
+    "address": { "@type": "PostalAddress", "addressLocality": "Москва", "addressCountry": "RU" },
+    "openingHours": "Mo-Su 07:00-23:00"
+  }
+  </script>
+
+  <script type="module" src="js/main.js" defer></script>
+  <script type="module" src="js/form.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a class="logo" href="#top" aria-label="Импульс — на главную">
+        <span class="logo__mark" aria-hidden="true">⚡</span>
+        <span class="logo__text">ИМ<strong>ПУЛЬС</strong></span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu">
+          <span class="nav__burger" aria-hidden="true"></span><span class="u-visually-hidden">Меню</span>
+        </button>
+        <ul class="nav__menu" id="nav-menu">
+          <li><a href="#directions">Направления</a></li>
+          <li><a href="#schedule">Расписание</a></li>
+          <li><a href="#trainers">Тренеры</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--primary site-header__cta" href="#trial">Пробная бесплатно</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__media" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <p class="kicker" data-reveal>Фитнес-клуб нового поколения · Москва</p>
+        <h1 class="hero__title" data-reveal>ПЕРВАЯ<br>ТРЕНИРОВКА —<br><span class="neon">БЕСПЛАТНО</span></h1>
+        <p class="hero__lead" data-reveal>Тренажёрный зал 1200&nbsp;м², 40+&nbsp;групповых программ, бокс
+          и&nbsp;кроссфит. Приходи на&nbsp;пробную — почувствуй импульс.</p>
+        <div class="hero__actions" data-reveal>
+          <a class="btn btn--primary btn--lg" href="#trial">Записаться на пробную →</a>
+          <a class="btn btn--ghost btn--lg" href="#schedule">Расписание</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+      <div class="container stats__inner">
+        <div class="stat"><span class="stat__num">1200</span><span class="stat__lbl">м² площадь</span></div>
+        <div class="stat"><span class="stat__num">40+</span><span class="stat__lbl">программ в неделю</span></div>
+        <div class="stat"><span class="stat__num">15</span><span class="stat__lbl">тренеров-эксперта</span></div>
+        <div class="stat"><span class="stat__num">07–23</span><span class="stat__lbl">часы работы</span></div>
+      </div>
+    </section>
+
+    <!-- Directions -->
+    <section class="section" id="directions">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <p class="kicker">Направления</p>
+          <h2 class="section__title">Выбери свой <span class="neon">формат</span></h2>
+        </header>
+        <div class="dirs" data-reveal>
+          <article class="dir"><span class="dir__ico">🏋️</span><h3>Тренажёрный зал</h3><p>Премиум-оборудование Technogym, свободные веса, зона функционала.</p></article>
+          <article class="dir"><span class="dir__ico">🥊</span><h3>Бокс и&nbsp;единоборства</h3><p>Ринг, мешки, группы и&nbsp;персональные. От&nbsp;новичка до&nbsp;спарринга.</p></article>
+          <article class="dir"><span class="dir__ico">🤸</span><h3>Групповые программы</h3><p>HIIT, йога, пилатес, сайклинг, стретчинг — 40+&nbsp;занятий в&nbsp;неделю.</p></article>
+          <article class="dir"><span class="dir__ico">💪</span><h3>Кроссфит</h3><p>Отдельная зона, WOD каждый день, сообщество и&nbsp;соревнования.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Schedule (изюминка) -->
+    <section class="section section--dark" id="schedule">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <p class="kicker">Групповые занятия</p>
+          <h2 class="section__title">Расписание на <span class="neon">неделю</span></h2>
+        </header>
+        <div class="schedule" data-reveal role="table" aria-label="Расписание групповых занятий">
+          <div class="schedule__head" role="row"><span>Время</span><span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span></div>
+          <div class="schedule__row" role="row">
+            <span class="schedule__time">09:00</span>
+            <span class="cls cls--yoga">Йога</span><span class="cls cls--hiit">HIIT</span><span class="cls cls--yoga">Йога</span><span class="cls cls--cycle">Сайкл</span><span class="cls cls--yoga">Йога</span><span class="cls cls--hiit">HIIT</span>
+          </div>
+          <div class="schedule__row" role="row">
+            <span class="schedule__time">12:00</span>
+            <span class="cls cls--cross">Кроссфит</span><span class="cls cls--box">Бокс</span><span class="cls cls--cross">Кроссфит</span><span class="cls cls--box">Бокс</span><span class="cls cls--cross">Кроссфит</span><span class="cls cls--stretch">Стретч</span>
+          </div>
+          <div class="schedule__row" role="row">
+            <span class="schedule__time">18:00</span>
+            <span class="cls cls--hiit">HIIT</span><span class="cls cls--cycle">Сайкл</span><span class="cls cls--box">Бокс</span><span class="cls cls--hiit">HIIT</span><span class="cls cls--cycle">Сайкл</span><span class="cls cls--cross">Кроссфит</span>
+          </div>
+          <div class="schedule__row" role="row">
+            <span class="schedule__time">20:00</span>
+            <span class="cls cls--box">Бокс</span><span class="cls cls--stretch">Стретч</span><span class="cls cls--cycle">Сайкл</span><span class="cls cls--stretch">Стретч</span><span class="cls cls--box">Бокс</span><span class="cls cls--yoga">Йога</span>
+          </div>
+        </div>
+        <p class="schedule__note">Полное расписание и&nbsp;запись на&nbsp;занятия — в&nbsp;приложении клуба. Воскресенье — свободный зал.</p>
+      </div>
+    </section>
+
+    <!-- Trainers -->
+    <section class="section" id="trainers">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <p class="kicker">Команда</p>
+          <h2 class="section__title">Твои <span class="neon">тренеры</span></h2>
+        </header>
+        <div class="trainers" data-reveal>
+          <article class="trainer">
+            <img src="assets/img/trainer-1.jpg" alt="Тренер Артём" width="500" height="620" loading="lazy" decoding="async" />
+            <div class="trainer__body"><h3>Артём Волков</h3><p class="trainer__spec">Силовой тренинг · КМС по пауэрлифтингу</p></div>
+          </article>
+          <article class="trainer">
+            <img src="assets/img/trainer-2.jpg" alt="Тренер Ника" width="500" height="620" loading="lazy" decoding="async" />
+            <div class="trainer__body"><h3>Ника Морозова</h3><p class="trainer__spec">Групповые, HIIT, йога · нутрициолог</p></div>
+          </article>
+          <article class="trainer">
+            <img src="assets/img/trainer-3.jpg" alt="Тренер Денис" width="500" height="620" loading="lazy" decoding="async" />
+            <div class="trainer__body"><h3>Денис Кравцов</h3><p class="trainer__spec">Бокс и кроссфит · мастер спорта</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trial form -->
+    <section class="section section--cta" id="trial">
+      <div class="container trial">
+        <div class="trial__text" data-reveal>
+          <h2 class="section__title">Забери <span class="neon">бесплатную</span> тренировку</h2>
+          <p>Оставь заявку — перезвоним, подберём время и&nbsp;тренера под твою цель.
+            Первое занятие и&nbsp;знакомство с&nbsp;клубом — за&nbsp;наш счёт.</p>
+          <ul class="trial__list">
+            <li>Бесплатная пробная + диагностика</li>
+            <li>Персональный план под цель</li>
+            <li>Без абонемента и&nbsp;обязательств</li>
+          </ul>
+        </div>
+        <form class="trial__form" id="trial-form" data-reveal novalidate>
+          <div class="field">
+            <label for="name">Имя</label>
+            <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-err" placeholder="Как тебя зовут" />
+            <span class="field__err" id="name-err" hidden>Введите имя</span>
+          </div>
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" required aria-describedby="phone-err" placeholder="+7 (___) ___-__-__" />
+            <span class="field__err" id="phone-err" hidden>Введите номер</span>
+          </div>
+          <div class="field">
+            <label for="time">Удобное время</label>
+            <select id="time" name="time">
+              <option>Утро (07:00–11:00)</option>
+              <option>День (11:00–16:00)</option>
+              <option>Вечер (16:00–23:00)</option>
+            </select>
+          </div>
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="u-visually-hidden" aria-hidden="true" />
+          <button type="submit" class="btn btn--primary btn--lg btn--block">Записаться на пробную</button>
+          <p class="trial__note">Нажимая кнопку, ты&nbsp;соглашаешься с&nbsp;<a href="#">политикой конфиденциальности</a>.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Contacts -->
+    <section class="section" id="contacts">
+      <div class="container contacts">
+        <div class="contacts__info">
+          <h2 class="section__title">Где мы</h2>
+          <p><a class="contacts__phone" href="tel:+79000000000">+7 (900) 000-00-00</a></p>
+          <p>Ежедневно 07:00–23:00</p>
+          <p>г. Москва, ул. Спортивная, 7 (2 мин от метро)</p>
+          <p><a href="mailto:hello@impulse-fit.ru">hello@impulse-fit.ru</a></p>
+        </div>
+        <div class="contacts__map">
+          <iframe title="Карта: клуб Импульс" src="https://yandex.ru/map-widget/v1/?ll=37.620%2C55.736&z=14" width="100%" height="340" loading="lazy" style="border:0;border-radius:12px"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© <span id="year">2026</span> Фитнес-клуб «ИМПУЛЬС» · Москва</p>
+      <p><a href="#top">Наверх ↑</a></p>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="thanks-modal" aria-labelledby="thanks-title">
+    <div class="modal__body">
+      <div class="modal__icon" aria-hidden="true">💪</div>
+      <h2 id="thanks-title">Заявка принята!</h2>
+      <p>Перезвоним в&nbsp;течение 15&nbsp;минут и&nbsp;запишем тебя на&nbsp;бесплатную тренировку.</p>
+      <button class="btn btn--primary" id="thanks-close" autofocus>Погнали</button>
+    </div>
+  </dialog>
+
+  <a class="fab fab--wa" href="https://wa.me/79000000000" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 15l-1.3 4.8 5-1.3A10 10 0 1 0 12 2zm5.5 14.3c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.2-.8-2.7-1.1-4.4-3.9-4.5-4.1-.1-.2-1-1.4-1-2.6s.6-1.8.9-2.1c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.2.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.9.9c.3.1.5.2.5.4 0 .2 0 .9-.2 1.5z"/></svg>
+  </a>
+</body>
+</html>
